@@ -6,6 +6,8 @@ These postings mention remote work and a Canadian province. A province name can 
 
 [Search by employer or location](https://sawell.app/canada-remote-jobs?utm_source=github&utm_medium=list&utm_campaign=ca-remote-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=ca-remote-positions)
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 | Company | Role | Location | Province mentioned | Posted |
 | --- | --- | --- | --- | --- |
 | Moose Toys | [Senior Director, Marketing &amp; Retail Execution – Canada (12-Month Contract) (Remote)](https://sawell.app/jobs/senior-director-marketing-retail-execution-canada-12-month-contract-remote-at-moose-toys-cj_5376ed588e5768da78df708776c61c344a9652ef?utm_source=github&utm_medium=list&utm_campaign=ca-remote-positions) | Toronto | Ontario | 2026-12-25 |
